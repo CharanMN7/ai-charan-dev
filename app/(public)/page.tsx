@@ -54,9 +54,9 @@ export default function Home() {
   return (
     <>
       <section className="flex flex-col gap-4 md:gap-6">
-        <Badge variant="outline" className="py-1 px-2 rounded-full border-violet-500/20 bg-violet-500/10">
-          <div className="animate-pulse size-2 rounded-full bg-violet-500 mr-1"></div>
-          <span className="text-violet-500">Learning in progress...</span>
+        <Badge variant="outline" className="py-1 px-2 rounded-full border-yellow-500/20 bg-yellow-500/10">
+          <div className="animate-pulse size-2 rounded-full bg-yellow-500 mr-1"></div>
+          <span className="text-yellow-500">Learning in progress...</span>
         </Badge>
         <h2 className="text-4xl md:text-6xl font-bold">
           Exploring
@@ -67,7 +67,7 @@ export default function Home() {
           AI with Charan is a website for AI notes, projects, videos, courses, guides, tutorials, and more. Created by
           Charan Manikanta Nalla, and powered by devsForFun studio.
         </p>
-        <p className="text-lg md:text-2xl font-light text-muted-foreground text-violet-500">
+        <p className="text-lg md:text-2xl font-light text-muted-foreground">
           I&apos;m documenting my AI journey from fundamentals to building real things. Expect notes, small projects,
           and videos made while learning out loud.
         </p>
@@ -124,8 +124,8 @@ export default function Home() {
             ))}
           </CarouselContent>
           <div className="flex items-center justify-center gap-2 mt-4">
-            <CarouselPrevious className="static translate-y-0 border-violet-500/20 hover:bg-violet-500/10 hover:border-violet-500/40" />
-            <CarouselNext className="static translate-y-0 border-violet-500/20 hover:bg-violet-500/10 hover:border-violet-500/40" />
+            <CarouselPrevious className="static translate-y-0 border-amber-500/20 hover:bg-amber-500/10 hover:border-amber-500/40" />
+            <CarouselNext className="static translate-y-0 border-amber-500/20 hover:bg-amber-500/10 hover:border-amber-500/40" />
           </div>
         </Carousel>
       </section>
